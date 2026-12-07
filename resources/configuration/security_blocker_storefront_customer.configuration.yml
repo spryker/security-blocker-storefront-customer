@@ -2,7 +2,7 @@
 features:
     - key: security
       name: Security
-      description: Protection of the Storefront, Back Office and Merchant Portal login forms.
+      description: Protection of the login forms, password reset forms and API endpoints of the Storefront, Back Office and Merchant Portal.
       enabled: true
       order: 90
       tabs:

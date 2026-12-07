@@ -1,5 +1,5 @@
 Security,Sicherheit
-"Protection of the Storefront, Back Office and Merchant Portal login forms.","Schutz der Anmeldeformulare von Storefront, Back Office und Merchant Portal."
+"Protection of the login forms, password reset forms and API endpoints of the Storefront, Back Office and Merchant Portal.","Schutz der Anmeldeformulare, der Formulare zum Zurücksetzen des Passworts und der API-Endpunkte von Storefront, Back Office und Merchant Portal."
 "Login Lock",Anmeldesperre
 "When failed logins lock an account or make the login forms ask for a security check (CAPTCHA). A locked account cannot log in, even with the correct password, until the lock ends.","Wann fehlgeschlagene Anmeldungen ein Konto sperren oder die Anmeldeformulare eine Sicherheitsprüfung (CAPTCHA) verlangen lassen. Ein gesperrtes Konto kann sich bis zum Ende der Sperre nicht anmelden, auch nicht mit dem richtigen Passwort."
 "Customer Accounts",Kundenkonten

@@ -1,5 +1,5 @@
 Security,Security
-"Protection of the Storefront, Back Office and Merchant Portal login forms.","Protection of the Storefront, Back Office and Merchant Portal login forms."
+"Protection of the login forms, password reset forms and API endpoints of the Storefront, Back Office and Merchant Portal.","Protection of the login forms, password reset forms and API endpoints of the Storefront, Back Office and Merchant Portal."
 "Login Lock","Login Lock"
 "When failed logins lock an account or make the login forms ask for a security check (CAPTCHA). A locked account cannot log in, even with the correct password, until the lock ends.","When failed logins lock an account or make the login forms ask for a security check (CAPTCHA). A locked account cannot log in, even with the correct password, until the lock ends."
 "Customer Accounts","Customer Accounts"
